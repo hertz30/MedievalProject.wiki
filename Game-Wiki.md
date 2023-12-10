@@ -12,8 +12,9 @@ Haiying Zeng \
 Joey Breckon \
 Ayden Pingleton
 
-12.07.2023\
-Wiki v0.1
+<sub>12.10.2023\
+Wiki v0.2\
+~Tulsano Wibisono</sub>
 
 
 # Table of Contents
@@ -31,6 +32,9 @@ Wiki v0.1
 5. [Game Synopsis](#game-synopsis)\
     5A. [Story setting](#story-setting)\
     5B. [Player’s Role](#players-role)
+6. [Credits](#credits)\
+    6A. [VFX](#vfx)\
+    6B. [Assets](#assets)
 
 
 # Game Overview
@@ -67,13 +71,15 @@ Take the role of an elf thief amidst a Robin Hood-esque story, overcoming enemie
 
 
 # Game Objectives
-There are four map sections, each with enemies guarding a gemstone.\
-Your goal is to raid each section and collect the gemstones.\
-After doing so, you will uncover the wizard tower in the middle of the map.
+There are four castle sections guarding a gemstone.\
+Your goal is to raid each section and collect the gemstones, then climb the top of the wizard tower in the middle of the map to complete the game.\
+Watch out for enemies along the way!
 
 Use the **WASD** keys to move and **Space** to jump.\
 **Left click** the mouse to use your mace attack.\
 Use the **mouse** for camera movement.
+
+Press **R** to respawn to the middle the map (if stuck) and press **ESC** for the menu screen.
 
 # Game Synopsis
 
@@ -85,3 +91,13 @@ In the kingdom of Tulvaria, an unnamed shadowy elf thief roams. Swift and sneaky
 The player's role is to safely traverse through each areas of the kingdom in search of the people's stolen/gatekept loot. Along the way, the player will encounter many obstacles, enemies, and bosses that will require strategy and patience.
 
 
+# Credits
+### VFX
+Sound Effects Engine - [FMOD](https://www.fmod.com/unity)\
+Game Music & Sounds composed by Haiying Zeng
+
+### Assets
+Clouds - [POLYGON Sampler Pack (Adventure)](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048#description)\
+Gem & Hearts - [POLYGON Sampler Pack (Prototype)](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048#description)\
+Characters, Terrain, Castles, Background - [Synty Simple Fantasy Pack](https://syntystore.com/products/simple-fantasy-cartoon-assets?variant=11954324733999)\
+MedievalSharp Font - [Google Fonts](https://fonts.google.com/specimen/MedievalSharp)
