@@ -79,7 +79,7 @@ Use the **WASD** keys to move and **Space** to jump.\
 **Left click** the mouse to use your mace attack.\
 Use the **mouse** for camera movement.
 
-Press **R** to respawn to the middle the map (if stuck) and press **ESC** for the menu screen.
+Press **R** to respawn at the middle the map and press **ESC** for the menu screen.
 
 # Game Synopsis
 
@@ -98,6 +98,6 @@ Game Music & Sounds composed by Haiying Zeng
 
 ### Assets
 Clouds - [POLYGON Sampler Pack (Adventure)](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048#description)\
-Gem & Hearts - [POLYGON Sampler Pack (Prototype)](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048#description)\
+Gems & Hearts - [POLYGON Sampler Pack (Prototype)](https://assetstore.unity.com/packages/3d/environments/polygon-sampler-pack-207048#description)\
 Characters, Terrain, Castles, Background - [Synty Simple Fantasy Pack](https://syntystore.com/products/simple-fantasy-cartoon-assets?variant=11954324733999)\
 MedievalSharp Font - [Google Fonts](https://fonts.google.com/specimen/MedievalSharp)
