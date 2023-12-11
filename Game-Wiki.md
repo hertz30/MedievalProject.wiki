@@ -7,10 +7,10 @@ Welcome to the wiki for _Plunderer of the Realms_, the action game centering aro
 
 
 **Game Design Team:**\
-Tulsano Wibisono - Game Designer and Programmer
-Haiying Zeng - Sound Designer and Programmer
-Joey Breckon -  Environment Designer and Story 
-Ayden Pingleton - Map Designer (Castle) and Tester
+Tulsano Wibisono - Game Designer and Programmer  
+Haiying Zeng - Sound Designer and Programmer  
+Joey Breckon -  Environment Designer and Story  
+Ayden Pingleton - Map Designer (Castle) and Tester  
 
 <sub>12.10.2023\
 Wiki v0.2\
