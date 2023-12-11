@@ -93,7 +93,7 @@ The player's role is to safely traverse through each areas of the kingdom in sea
 
 # Credits
 ### SFX
-Sound implemented using FMOD(https://www.fmod.com/unity)\
+Sound implemented using FMOD(https://www.fmod.com/unity)
 Game Music composed by Haiying Zeng
 Sound effects from Pixabay
 
