@@ -6,11 +6,11 @@
 Welcome to the wiki for _Plunderer of the Realms_, the action game centering around an elf thief on their journey to become a symbol of fairness in an unjust land. 
 
 
-**Game Designers:**\
-Tulsano Wibisono\
-Haiying Zeng \
-Joey Breckon \
-Ayden Pingleton
+**Game Design Team:**\
+Tulsano Wibisono - Game Designer and Programmer
+Haiying Zeng - Sound Designer and Programmer
+Joey Breckon -  Environment Designer and Story 
+Ayden Pingleton - Map Designer (Castle) and Tester
 
 <sub>12.10.2023\
 Wiki v0.2\
