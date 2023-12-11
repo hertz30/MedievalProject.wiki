@@ -45,11 +45,11 @@ Wiki v0.2\
 * Target Market: Ages 8+, casual gamers
 ### High Concept
 **Game Vision**\
-_Plunderer of the Realms_ is a medieval-styled action game which tells the story of an unnamed elf thief who steals from the rich in order to bring justice to the poor amidst an unjust land. As the player hops between different maps and kingdoms, they will come across many enemies and other challenges as they seek the gatekept loot for the people.
+_Plunderer of the Realms_ is a medieval-styled action game that tells the story of an unnamed elf thief who steals from the rich in order to bring justice to the poor amidst an unjust land. As the player hops between different maps and kingdoms, they will come across many enemies and other challenges as they seek the gatekept loot for the people.
 
 
 **X-Statement**\
-Take the role of an elf thief amidst a Robin Hood-esque story, overcoming enemies and challenges to obtain the loot to bring back to the villagers. Be the hero the people needed.
+Take the role of an elf thief amidst a Robin Hood-esque story, overcoming enemies and challenges to obtain the kingdoms' riches for the villagers. Be the hero the people need.
 
 
 # Game Features
@@ -80,16 +80,16 @@ Use the **WASD** keys to move and **Space** to jump.\
 **Left click** the mouse to use your mace attack.\
 Use the **mouse** for camera movement.
 
-Press **R** to respawn at the middle the map and press **ESC** for the menu screen.
+Press **R** to respawn in the middle of the map and press **ESC** for the menu screen.
 
 # Game Synopsis
 
 ### Story Setting
-In the kingdom of Tulvaria, an unnamed shadowy elf thief roams. Swift and sneaky, the thief steals from the rich, taking their treasures and handing them out to the poor. As the legend spreads, hope awakens among the downtrodden, inspiring a quiet rebellion against the kingdom's inequality. In an unexpected twist, the thief forms an alliance with a mysterious wizard who shares a similar vision of redistributing the kingdom's wealth for the benefit of the people. Together, they become formidable allies in the pursuit of justice, with the elf thief serving as a symbol of fairness in an unjust land.
+In the kingdom of Tulvaria, an unnamed shadowy elf thief roams. Swift and sneaky, the thief steals from the rich, taking their treasures and handing them out to the poor. As the legend spreads, hope awakens among the downtrodden, inspiring a quiet rebellion against the kingdom's inequality. In an unexpected twist, the thief forms an alliance with a mysterious wizard who shares a similar vision. Together, they become formidable allies in the pursuit of justice. The thief skillfully raids the opulent realms, bringing their spoils to the wizard who, in turn, redistributes the riches among the deserving populace. This dynamic duo is challenging the established order and stands as a symbol of fairness in an unjust land.
 
 
 ### Player's Role
-The player's role is to safely traverse through each areas of the kingdom in search of the people's stolen/gatekept loot. Along the way, the player will encounter many obstacles, enemies, and bosses that will require strategy and patience.
+The player's role is to safely traverse through each area of the kingdom in search of the people's stolen/gatekept loot. Along the way, the player will encounter many obstacles and enemies that will require strategy and patience.
 
 
 # Credits
