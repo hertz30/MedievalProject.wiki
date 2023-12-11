@@ -54,7 +54,7 @@ Take the role of an elf thief amidst a Robin Hood-esque story, overcoming enemie
 
 # Game Features
 ### Unique Selling Point
-* Traverse a thief character among different paths with different objectives; level-progression generated based on player choice
+* Dive into a thrilling adventure with our unique game, where you control a cunning thief navigating various paths with distinct objectives. Enjoy the freedom to choose your playstyle – whether you prefer a stealthy approach, avoiding enemies at all costs, or embracing the challenge by taking on foes in intense encounters. The power is in your hands to decide how many adversaries stand between you and your ultimate goal.
 ### Other Key Features
 * Built-in save system for progression
 * Plethora of attacks/enemy designs in a hack-and-slash combat system
