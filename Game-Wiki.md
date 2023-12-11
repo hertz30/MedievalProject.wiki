@@ -12,7 +12,7 @@ Haiying Zeng - Sound Designer and Programmer
 Joey Breckon -  Environment Designer and Story  
 Ayden Pingleton - Map Designer (Castle) and Tester  
 
-<sub>12.10.2023\
+<sub>12.11.2023\
 Wiki v0.3\
 ~Tulsano Wibisono, Haiying Zeng</sub>
 
