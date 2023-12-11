@@ -77,7 +77,7 @@ Your goal is to raid each section and collect the gemstones, then climb the top 
 Watch out for enemies along the way!
 
 Use the **WASD** keys to move and **Space** to jump.\
-**Left click** the mouse to use your mace attack.\
+**Left-click** the mouse to use your mace attack.\
 Use the **mouse** for camera movement.
 
 Press **R** to respawn in the middle of the map and press **ESC** for the menu screen.
