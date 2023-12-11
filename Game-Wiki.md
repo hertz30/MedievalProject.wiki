@@ -1,7 +1,7 @@
 # Plunderer of the Realms 
 ![](https://img.itch.zone/aW1nLzE0MjY4MTQ2LnBuZw==/315x250%23c/wu13Kn.png)
 
-(FA'23 CSG-3023 Game Design Challenge: Action Game)
+(FA '23 CSG-3023 Game Design Challenge: Action Game)
 
 Welcome to the wiki for _Plunderer of the Realms_, the action game centering around an elf thief on their journey to become a symbol of fairness in an unjust land. 
 
@@ -85,7 +85,7 @@ Press **R** to respawn at the middle the map and press **ESC** for the menu scre
 # Game Synopsis
 
 ### Story Setting
-In the kingdom of Tulvaria, an unnamed shadowy elf thief roams. Swift and sneaky, the thief steals from the rich, taking their treasures and handing them out to the poor. As the legend spreads, hope awakens among the downtrodden, inspiring a quiet rebellion against the kingdom's inequality.  In the pursuit of justice, the elf thief becomes a symbol of fairness in an unjust land.
+In the kingdom of Tulvaria, an unnamed shadowy elf thief roams. Swift and sneaky, the thief steals from the rich, taking their treasures and handing them out to the poor. As the legend spreads, hope awakens among the downtrodden, inspiring a quiet rebellion against the kingdom's inequality. In an unexpected twist, the thief forms an alliance with a mysterious wizard who shares a similar vision of redistributing the kingdom's wealth for the benefit of the people. Together, they become formidable allies in the pursuit of justice, with the elf thief serving as a symbol of fairness in an unjust land.
 
 
 ### Player's Role
