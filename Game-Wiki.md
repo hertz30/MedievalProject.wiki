@@ -94,8 +94,8 @@ The player's role is to safely traverse through each area of the kingdom in sear
 
 # Credits
 ### SFX
-Sound implemented using [FMOD](https://www.fmod.com/unity)  
 Game Music composed by Haiying Zeng  
+Sound implemented using [FMOD](https://www.fmod.com/unity)  
 Sound effects from [Pixabay](https://pixabay.com/)  
 
 ### Assets
